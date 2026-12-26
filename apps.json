@@ -31,7 +31,7 @@
     {
       "id": "beamweave",
       "name": "Beamweave",
-      "tagline": "Projection mapping, LED pixel mapping and NDI.",
+      "tagline": "Projection mapping: media, surfaces and projectors on one canvas, with a cue list.",
       "color": "#e94f8a",
       "releases": "Cheter0410/beamweave-releases",
       "macos": {
@@ -138,6 +138,35 @@
       "dev": {
         "repo": "jay212-1/pulse",
         "folder": "pulse",
+        "release": "./release.sh",
+        "install_macos": "bash install-mac.sh",
+        "install_linux": "./install.sh"
+      }
+    },
+    {
+      "id": "maestro",
+      "name": "Maestro",
+      "tagline": "Click tracks with cues and announcements, and the conductor screen.",
+      "color": "#f97316",
+      "releases": "jay212-1/maestro-releases",
+      "icon_url": "https://raw.githubusercontent.com/Cheter0410/showtime-suite-releases/main/icons/maestro.png",
+      "macos": {
+        "asset_suffix": ".dmg",
+        "app": "Maestro.app"
+      },
+      "windows": {
+        "asset_prefix": "Maestro-Setup-",
+        "asset_suffix": ".exe",
+        "inno_app_id": "{FE6697FC-3CF1-4562-8865-3D596D8E20C0}",
+        "exe": "maestro.exe"
+      },
+      "linux": {
+        "asset_suffix": "-linux-x86_64.tar.gz",
+        "bin": "maestro"
+      },
+      "dev": {
+        "repo": "jay212-1/maestro",
+        "folder": "maestro",
         "release": "./release.sh",
         "install_macos": "bash install-mac.sh",
         "install_linux": "./install.sh"
